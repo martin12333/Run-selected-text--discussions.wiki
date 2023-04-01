@@ -1,10 +1,10 @@
 # eepitch and eev
 
 
-* http://angg.twu.net/e/
+* http://anggtwu.net/e/
 
 
-* http://angg.twu.net/eev-manifesto.html
+* http://anggtwu.net/eev-manifesto.html
 
 * https://github.com/edrx/eev
 
