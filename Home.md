@@ -1,1 +1,3 @@
 contributions are welcome, of course ---------------------->  
+
+todo: add more of distantly related tools: autohotkey, tmux, ...
